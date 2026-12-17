@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-medicalDark: #2D4386;
+  --color-medicalMint: #45C4D6;
+  --color-medicalMid: #008790;
+  --color-medicalDeep: #2D4386;
+  --color-medicalPlum: #1F336E;
+  --color-medicalSoft: #94D5D6;
+  --color-medicalSlate: #567C85;
+  --color-medicalBg: #F2FAFB;
+  --color-medicalCardBg: #FFFFFF;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 4.5rem;
+  -webkit-text-size-adjust: 100%;
+}
+
+@media (min-width: 768px) {
+  html {
+    scroll-padding-top: 5.5rem;
+  }
+}
+
+body {
+  overflow-x: hidden;
+}
+
+a,
+button {
+  transition-duration: 300ms;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+  -webkit-tap-highlight-color: transparent;
+  touch-action: manipulation;
+}
+
+a:active,
+button:active {
+  transform: scale(0.98);
+}
